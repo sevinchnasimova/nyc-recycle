@@ -17,15 +17,22 @@
     ></script>
     <script type="text/javascript">
       window.addEventListener("load", async function (event) {
-        const locations = await fetch("./locations.json").then((resp) =>
-          resp.json()
-        );
+        const locations = await fetch(
+          `./locations.json?ts=${Date.now()}`,
+          { cache: "no-store" }
+        )
+          .then((resp) => resp.json())
+          .catch((err) => {
+            console.error("Failed to load locations.json", err);
+            return [];
+          });
         var map = L.map("map").setView([40.73, -73.94], 12);
         L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
           maxZoom: 19,
           attribution:
             '&copy; <a href="http://www.openstreetmap.org/copyright">OpenStreetMap</a>',
         }).addTo(map);
+        const latLngs = [];
         locations.forEach((location) => {
           // const popUpElement = document
           // .getElementById("popup")
@@ -34,12 +41,20 @@
           // popUpElement.getElementById("address").innerHTML =
           // location["address"];
           // popUpElement.getElementById("phone").innerHTML = location["phone"];
-          L.marker([location["latitude"], location["longitude"]])
-            .addTo(map)
-            .bindPopup(
-              `<b>${location["name"]}</b><br>${location["description"]}<br>${location["address"]}<br>${location["phone"]}`
-            );
+          const lat = location["latitude"]; const lng = location["longitude"];
+          if (typeof lat === "number" && typeof lng === "number") {
+            latLngs.push([lat, lng]);
+            L.marker([lat, lng])
+              .addTo(map)
+              .bindPopup(
+                `<b>${location["name"]}</b><br>${location["description"]}<br>${location["address"]}<br>${location["phone"]}`
+              );
+          }
         });
+        if (latLngs.length > 0) {
+          const bounds = L.latLngBounds(latLngs);
+          map.fitBounds(bounds, { padding: [40, 40], maxZoom: 12 });
+        }
       });
     </script>
   </head>
