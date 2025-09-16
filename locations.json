@@ -41,7 +41,7 @@
   },
   {
     "name": "Boro Park Redemption Center",
-    "description": "Boro Park Redemption Center accepts NYC redeemable bottles. Separate your recyclables by material into clear bags to bring them into this center. They are now offering $0.06 on plastic and can items above 1000 pieces.",
+    "description": "Boro Park Redemption Center accepts NYC redeemable bottles. Separate your recyclables by material into clear bags to bring them into this center. They are now offering /bin/zsh.06 on plastic and can items above 1000 pieces.",
     "address": "981 McDonald Ave, Brooklyn, NY 11230",
     "phone": "(718) 854-6156",
     "latitude": 40.6297646,
@@ -77,5 +77,805 @@
     "address": "19 Cliff St, New York, NY 10038",
     "latitude": 40.708438966566035,
     "longitude": -74.00550583208265
+  },
+  {
+    "name": "New York Recycling LLC",
+    "description": "New York Recycling LLC specializes in construction and demolition recycling. They accept clean soil, asphalt, concrete, and yard waste. Located in the Bronx with convenient access via major highways.",
+    "address": "475 Exterior St, Bronx, NY 10451",
+    "phone": "(718) 742-0755",
+    "latitude": 40.817778,
+    "longitude": -73.920833
+  },
+  {
+    "name": "Allocco Recycling",
+    "description": "Allocco Recycling offers fill material transfer station, aggregate supply, and scrap metal recycling services. They are LEED certified and provide environmentally responsible recycling solutions.",
+    "address": "540 Kingsland Ave, Brooklyn, NY 11222",
+    "phone": "(718) 349-3094",
+    "latitude": 40.72306,
+    "longitude": -73.94028
+  },
+  {
+    "name": "Super Scrap Inc - East Elmhurst",
+    "description": "Super Scrap Inc is a full-service scrap metal recycling company. They provide pickup and container services, demolition services, and buy various types of metal including wire, copper, brass, aluminum, and electronic waste.",
+    "address": "69-15 Astoria Blvd, East Elmhurst, NY 11370",
+    "phone": "(347) 937-8737",
+    "latitude": 40.76167,
+    "longitude": -73.87889
+  },
+  {
+    "name": "Super Scrap Inc - Long Island City",
+    "description": "Super Scrap Inc's second location offers extended hours and comprehensive scrap metal recycling services. They specialize in electronic waste, motors, transformers, and various metals with competitive pricing.",
+    "address": "53-02 11th St, Long Island City, NY 11101",
+    "phone": "(347) 937-8737",
+    "latitude": 40.74472,
+    "longitude": -73.94833
+  },
+  {
+    "name": "American Recycling Management",
+    "description": "American Recycling Management operates a transfer station and recycling center that accommodates vehicles of all sizes. They offer roll-off container services and organic recycling with composting capabilities.",
+    "address": "172-33 Douglas Ave, Jamaica, NY 11433",
+    "phone": "(718) 739-2301",
+    "latitude": 40.69833,
+    "longitude": -73.78611
+  },
+  {
+    "name": "Bronx City Recycling",
+    "description": "Bronx City Recycling operates a fill material transfer station accepting concrete, dirt, rock, mixed asphalt, and masonry products. They supply cleanfill, base material, and various sizes of recycled stone.",
+    "address": "1390 Viele Ave, Bronx, NY 10474",
+    "phone": "(718) 860-6071",
+    "latitude": 40.81083,
+    "longitude": -73.88472
+  },
+  {
+    "name": "Scrap King USA",
+    "description": "Scrap King USA is a scrap metal recycling facility that accepts various types of metal waste. They provide convenient drop-off services for both individuals and businesses looking to recycle metal materials.",
+    "address": "374 Greenpoint Ave, Brooklyn, NY 11222",
+    "phone": "(718) 383-3737",
+    "latitude": 40.73056,
+    "longitude": -73.94722
+  },
+  {
+    "name": "Brooklyn Material Recovery Facility (Circular Services)",
+    "description": "The largest and most sophisticated recycling plant in North America, processing most of NYC's curbside recyclables. Features sustainability elements including wind turbines, solar arrays, and educational tours.",
+    "address": "2601 2nd Ave, Brooklyn, NY 11232",
+    "phone": "(718) 788-7964",
+    "latitude": 40.66611,
+    "longitude": -74.00889
+  },
+  {
+    "name": "Liquid Technology",
+    "description": "Liquid Technology offers IT asset disposition and e-waste recycling services. They provide secure data destruction and environmentally responsible recycling.",
+    "address": "140 58th St, Suite 8C, Box 33, Brooklyn, NY 11220",
+    "phone": "(800) 797-5478",
+    "latitude": 40.64,
+    "longitude": -74.02
+  },
+  {
+    "name": "Revivn",
+    "description": "Revivn provides IT asset disposition and hardware repurposing services. They specialize in extending the life of technology through responsible recycling.",
+    "address": "141 Flushing Ave, Suite 801, Brooklyn, NY 11205",
+    "phone": "(347) 762-8193",
+    "latitude": 40.7,
+    "longitude": -73.97
+  },
+  {
+    "name": "LES Ecology Center",
+    "description": "LES Ecology Center offers e-waste recycling and composting services, and hosts educational programs on urban sustainability.",
+    "address": "128 2nd Ave, New York, NY 10003",
+    "phone": "(212) 477-4022",
+    "latitude": 40.72,
+    "longitude": -73.98
+  },
+  {
+    "name": "Sims Municipal Recycling",
+    "description": "Sims Municipal Recycling processes curbside recyclables for NYC. They operate one of the largest material recovery facilities in the city.",
+    "address": "472 2nd Ave, Brooklyn, NY 11232",
+    "phone": "(718) 965-1372",
+    "latitude": 40.66611,
+    "longitude": -74.00889
+  },
+  {
+    "name": "ERI (Electronic Recyclers International)",
+    "description": "ERI provides e-waste recycling and IT asset disposition services. They are certified for secure data destruction and environmental compliance.",
+    "address": "28-07 Jackson Ave, 5th Floor, Long Island City, NY 11101",
+    "phone": "(800) 374-3473",
+    "latitude": 40.74472,
+    "longitude": -73.94833
+  },
+  {
+    "name": "GreenChip Recycling",
+    "description": "GreenChip Recycling offers electronic recycling and hard drive shredding services. They provide secure data destruction and environmentally responsible recycling.",
+    "address": "540 Kingsland Ave, Brooklyn, NY 11222",
+    "phone": "(718) 349-2620",
+    "latitude": 40.72306,
+    "longitude": -73.94028
+  },
+  {
+    "name": "Ombligo Inc.",
+    "description": "Ombligo Inc. provides IT asset disposition and recycling services. They specialize in secure data destruction and environmentally responsible e-waste recycling.",
+    "address": "140 58th St, Building B, Suite 4G, Brooklyn, NY 11220",
+    "phone": "(718) 384-0792",
+    "latitude": 40.64,
+    "longitude": -74.02
+  },
+  {
+    "name": "Big Reuse",
+    "description": "Big Reuse is a nonprofit organization offering reuse and recycling services. They promote sustainable practices and community engagement.",
+    "address": "1 12th St, Brooklyn, NY 11215",
+    "phone": "(718) 725-8925",
+    "latitude": 40.67,
+    "longitude": -73.98
+  },
+  {
+    "name": "Working and Learning Together",
+    "description": "Working and Learning Together provides e-waste recycling services. They focus on community education and environmental responsibility.",
+    "address": "138 Hinsdale St, Brooklyn, NY 11207",
+    "phone": "(917) 543-3040",
+    "latitude": 40.67479,
+    "longitude": -73.90232
+  },
+  {
+    "name": "Monroe Computer Systems Asset Disposal",
+    "description": "Monroe Computer Systems Asset Disposal offers IT asset disposal services. They provide secure data destruction and environmentally responsible recycling.",
+    "address": "37 Industrial Park Circle, Rochester, NY 14624",
+    "phone": "(585) 235-2274",
+    "latitude": 43.1,
+    "longitude": -77.65
+  },
+  {
+    "name": "Hometown Computers LLC",
+    "description": "Hometown Computers LLC provides computer recycling services. They offer secure data destruction and environmentally responsible disposal.",
+    "address": "3910 Buffalo Road Unit 3, Rochester, NY 14624",
+    "phone": "(585) 615-6784",
+    "latitude": 43.1,
+    "longitude": -77.65
+  },
+  {
+    "name": "Li-Cycle Inc.",
+    "description": "Li-Cycle Inc. specializes in lithium-ion battery recycling. They provide safe and environmentally responsible battery disposal services.",
+    "address": "1669 Lake Avenue, Building 350, Rochester, NY 14615",
+    "phone": "(647) 503-0700",
+    "latitude": 43.1,
+    "longitude": -77.65
+  },
+  {
+    "name": "Cash For Cans Express",
+    "description": "Cash For Cans Express offers bottle and can redemption services. They provide convenient drop-off locations for recyclable containers.",
+    "address": "526 Junius St, Brooklyn, NY 11212",
+    "phone": "Not available",
+    "latitude": 40.66,
+    "longitude": -73.92
+  },
+  {
+    "name": "NYC Compost Project Hosted by Big Reuse",
+    "description": "NYC Compost Project provides composting services and education. They promote sustainable waste management practices and community engagement.",
+    "address": "1 12th St, Brooklyn, NY 11215",
+    "phone": "(718) 725-8925",
+    "latitude": 40.67,
+    "longitude": -73.98
+  },
+  {
+    "name": "Lower East Side Ecology Center",
+    "description": "Lower East Side Ecology Center offers e-waste recycling and composting services, and hosts educational programs on urban sustainability.",
+    "address": "128 2nd Ave, New York, NY 10003",
+    "phone": "(212) 477-4022",
+    "latitude": 40.72,
+    "longitude": -73.98
+  },
+  {
+    "name": "Allocco Recycling - Scholes Street",
+    "description": "Allocco Recycling Scholes Street Transfer & Processing facility provides fill material transfer station, aggregate supply, and scrap metal recycling services. They offer environmentally responsible recycling solutions for construction materials.",
+    "address": "594 Scholes St, Brooklyn, NY 11237",
+    "phone": "(718) 386-5750",
+    "latitude": 40.71105,
+    "longitude": -73.92769
+  },
+  {
+    "name": "Urban Metal Recycling",
+    "description": "Urban Metal Recycling is a metal recycling facility offering services for various metal materials. Note: This location may need verification for current operations.",
+    "address": "8701 Ditmas Ave, Brooklyn, NY 11236",
+    "phone": "Not available",
+    "latitude": 40.64,
+    "longitude": -73.92
+  },
+  {
+    "name": "5 Cent Bottle Return",
+    "description": "A bottle and can redemption center accepting NYC redeemable bottles. Note: Located outside NYC in Pearl River, NY. This is a bottle/can redemption center.",
+    "address": "6 E Dexter Plz, Pearl River, NY 10965",
+    "phone": "Not available",
+    "latitude": 41.06,
+    "longitude": -74.01
+  },
+  {
+    "name": "DSNY Special Waste Drop-Off Site \u2013 Bronx",
+    "description": "NYC Department of Sanitation special waste drop-off site for hazardous household products. Open Thursday, Friday, and Saturday 9:00 AM to 5:00 PM. Note: This is for hazardous waste, not general recycling.",
+    "address": "Hunts Point at Farragut Street and the East River, Bronx, NY",
+    "phone": "(212) 639-9675",
+    "latitude": 40.81,
+    "longitude": -73.88
+  },
+  {
+    "name": "DSNY Special Waste Drop-Off Site \u2013 Brooklyn",
+    "description": "NYC Department of Sanitation special waste drop-off site for hazardous household products. Open Thursday, Friday, and Saturday 9:00 AM to 5:00 PM. Note: This is for hazardous waste, not general recycling.",
+    "address": "459 North Henry Street, Brooklyn, NY 11222",
+    "phone": "(212) 639-9675",
+    "latitude": 40.73,
+    "longitude": -73.95
+  },
+  {
+    "name": "DSNY Special Waste Drop-Off Site \u2013 Manhattan",
+    "description": "NYC Department of Sanitation special waste drop-off site for hazardous household products. Open Thursday, Friday, and Saturday 9:00 AM to 5:00 PM. Note: This is for hazardous waste, not general recycling.",
+    "address": "74 Pike Slip, between Cherry Street and South Street (under the Manhattan Bridge), New York, NY 10002",
+    "phone": "(212) 639-9675",
+    "latitude": 40.71,
+    "longitude": -73.99
+  },
+  {
+    "name": "DSNY Special Waste Drop-Off Site \u2013 Queens",
+    "description": "NYC Department of Sanitation special waste drop-off site for hazardous household products. Open Thursday, Friday, and Saturday 9:00 AM to 5:00 PM. Note: This is for hazardous waste, not general recycling.",
+    "address": "30th Avenue, between 120th and 122nd Streets, College Point, NY",
+    "phone": "(212) 639-9675",
+    "latitude": 40.78,
+    "longitude": -73.85
+  },
+  {
+    "name": "PaintCare Drop-Off Site",
+    "description": "PaintCare network of drop-off sites accepting up to 5 gallons of unwanted paint per visit. Residents can find the nearest site by entering their zip code on the PaintCare website. Note: This is a network of locations, not a specific center.",
+    "address": "Various locations across NYC",
+    "phone": "(855) 724-6809",
+    "latitude": 40.75,
+    "longitude": -73.98
+  },
+  {
+    "name": "H&M Textile Recycling Bins",
+    "description": "H&M stores in NYC provide textile recycling bins, usually near the register, where customers can drop off unwanted clothing and textiles. Note: These are retail store bins, not dedicated recycling centers.",
+    "address": "Various H&M store locations across NYC",
+    "phone": "(800) 466-7467",
+    "latitude": 40.75,
+    "longitude": -73.98
+  },
+  {
+    "name": "GrowNYC Farmers Markets \u2013 Textile Recycling",
+    "description": "Certain GrowNYC farmers markets offer textile recycling drop-off services, allowing residents to recycle unwanted clothing and textiles. Note: These are events at farmers markets, not permanent centers.",
+    "address": "Various GrowNYC farmers market locations across NYC",
+    "phone": "(212) 788-7900",
+    "latitude": 40.75,
+    "longitude": -73.98
+  },
+  {
+    "name": "Broadway Green Alliance E-Waste & Textile Disposal Events",
+    "description": "Organizes free e-waste and textile disposal events in Times Square, typically held twice a year. Residents can drop off unwanted electronics and textiles during these events. Note: These are events, not permanent centers. This is an event-based disposal service.",
+    "address": "Times Square, New York, NY",
+    "phone": "(212) 997-1960",
+    "latitude": 40.76,
+    "longitude": -73.98
+  },
+  {
+    "name": "Recycle Track Systems",
+    "description": "Recycle Track Systems provides customized waste solutions for customers, focusing on waste, recycling, and diversion reporting. Note: This is a business service, not a public drop-off center.",
+    "address": "New York, NY",
+    "phone": "(212) 226-5555",
+    "latitude": 40.75,
+    "longitude": -73.98
+  },
+  {
+    "name": "Food Bank For New York City",
+    "description": "A nonprofit organization that provides food assistance to over 1.5 million New Yorkers annually through a network of more than 1,000 community-based food programs. Accepts food donations.",
+    "address": "39 Broadway, New York, NY 10006",
+    "phone": "(212) 566-7855",
+    "latitude": 40.71,
+    "longitude": -74.01
+  },
+  {
+    "name": "City Harvest",
+    "description": "A food rescue organization that collects surplus food and delivers it free of charge to food pantries, soup kitchens, and other community programs across NYC. Accepts food donations.",
+    "address": "6 East 32nd Street, New York, NY 10016",
+    "phone": "(646) 412-0600",
+    "latitude": 40.75,
+    "longitude": -73.98
+  },
+  {
+    "name": "NY Common Pantry",
+    "description": "Provides food, housing, and social services to individuals and families in need, aiming to reduce hunger and promote dignity and self-sufficiency. Accepts food donations.",
+    "address": "8 East 109th Street, New York, NY 10029",
+    "phone": "(917) 720-9700",
+    "latitude": 40.79,
+    "longitude": -73.95
+  },
+  {
+    "name": "Masbia Soup Kitchen Network",
+    "description": "Operates kosher soup kitchens in Brooklyn and Queens, serving over 500 free, hot kosher meals nightly to individuals and families in need. Accepts food donations.",
+    "address": "Brooklyn, NY",
+    "phone": "(718) 972-4446",
+    "latitude": 40.65,
+    "longitude": -73.95
+  },
+  {
+    "name": "Staten Island Compost Facility",
+    "description": "NYC's largest permitted compost facility, processing food scraps and yard waste from city agencies and nonprofits to produce nutrient-rich compost. Note: May not accept public drop-offs.",
+    "address": "450 West Service Road, Staten Island, NY 10313",
+    "phone": "(212) 639-9675",
+    "latitude": 40.62,
+    "longitude": -74.18
+  },
+  {
+    "name": "Big Reuse Compost Program",
+    "description": "Operates food scrap drop-off sites across NYC and provides composting services to local schools and community organizations. Note: This is a program with multiple locations.",
+    "address": "Brooklyn, NY",
+    "phone": "(718) 725-8925",
+    "latitude": 40.67,
+    "longitude": -73.98
+  },
+  {
+    "name": "LES Ecology Center Compost Program",
+    "description": "Provides free food scrap drop-off sites and operates a community composting program, turning organic waste into compost for local gardens. Note: This is a program with multiple locations.",
+    "address": "Brooklyn, NY",
+    "phone": "(212) 477-4022",
+    "latitude": 40.7,
+    "longitude": -73.97
+  },
+  {
+    "name": "Hudson River Park Community Compost Program",
+    "description": "Offers compost drop-off sites throughout the park, allowing residents to dispose of food scraps and yard waste for composting. Note: This is a program with multiple locations.",
+    "address": "Hudson River Park, New York, NY",
+    "phone": "(212) 627-2020",
+    "latitude": 40.75,
+    "longitude": -74.0
+  },
+  {
+    "name": "West Side Community Garden Compost Program",
+    "description": "Operates a community composting program, collecting food scraps from members and turning them into compost for use in the garden. Note: This is a program with multiple locations.",
+    "address": "New York, NY",
+    "phone": "Not available",
+    "latitude": 40.75,
+    "longitude": -73.98
+  },
+  {
+    "name": "Smart Composting Bins",
+    "description": "Publicly accessible compost bins that allow residents to dispose of food scraps, food-soiled paper, and plant waste 24/7 for free. Note: These are bins at various locations across NYC.",
+    "address": "Various locations across NYC",
+    "phone": "(212) 639-9675",
+    "latitude": 40.75,
+    "longitude": -73.98
+  },
+  {
+    "name": "Metropolitan New York Coordinating Council on Jewish Poverty",
+    "description": "Provides food assistance, housing, and social services to individuals and families in need. Accepts food donations.",
+    "address": "77 Water Street, Manhattan, NY 10005",
+    "phone": "(212) 453-9600",
+    "latitude": 40.7,
+    "longitude": -74.01
+  },
+  {
+    "name": "Little Sisters of the Assumption Family Health Service",
+    "description": "Offers a food pantry, health services, and family support programs to East Harlem residents. Accepts food donations.",
+    "address": "333 East 115th Street, New York, NY 10029",
+    "phone": "(212) 348-1090",
+    "latitude": 40.79,
+    "longitude": -73.94
+  },
+  {
+    "name": "St. John's Bread and Life",
+    "description": "Provides food, medical, and social services to underserved communities in Brooklyn. Accepts food donations.",
+    "address": "795 Lexington Avenue, Brooklyn, NY 11221",
+    "phone": "(718) 574-0058",
+    "latitude": 40.69,
+    "longitude": -73.93
+  },
+  {
+    "name": "St. Francis Food Pantries and Shelters",
+    "description": "Offers food, shelter, and social services to individuals and families in the Bronx. Accepts food donations.",
+    "address": "223 East 156th Street, Bronx, NY 10451",
+    "phone": "(718) 292-2610",
+    "latitude": 40.82,
+    "longitude": -73.91
+  },
+  {
+    "name": "Food Bank For New York City \u2013 Bronx Office",
+    "description": "Provides food assistance and resources to Bronx residents through a network of community partners. Accepts food donations.",
+    "address": "1231 Lafayette Avenue, Bronx, NY 10474",
+    "phone": "(718) 991-4300",
+    "latitude": 40.83,
+    "longitude": -73.88
+  },
+  {
+    "name": "Earth Matter NY \u2013 Governors Island Composting Facility",
+    "description": "Operates a community composting facility, turning food scraps into nutrient-rich compost for local gardens. Note: This is a composting facility.",
+    "address": "Governors Island, New York, NY 10004",
+    "phone": "(212) 223-8000",
+    "latitude": 40.69,
+    "longitude": -74.02
+  },
+  {
+    "name": "Queens Botanical Garden Composting Facility",
+    "description": "Offers composting programs and workshops, promoting sustainable gardening practices. Note: This is a composting facility.",
+    "address": "43-50 Main Street, Flushing, NY 11355",
+    "phone": "(718) 886-3800",
+    "latitude": 40.75,
+    "longitude": -73.83
+  },
+  {
+    "name": "Brooklyn Botanic Garden Composting Facility",
+    "description": "Provides composting education and resources to the community, supporting urban sustainability. Note: This is a composting facility.",
+    "address": "990 Washington Avenue, Brooklyn, NY 11225",
+    "phone": "(718) 623-7200",
+    "latitude": 40.67,
+    "longitude": -73.96
+  },
+  {
+    "name": "New York Botanical Garden Composting Facility",
+    "description": "Offers composting demonstrations and workshops, fostering environmental stewardship. Note: This is a composting facility.",
+    "address": "2900 Southern Boulevard, Bronx, NY 10458",
+    "phone": "(718) 817-8700",
+    "latitude": 40.86,
+    "longitude": -73.88
+  },
+  {
+    "name": "Compost Power NY",
+    "description": "Provides composting services and education, helping communities reduce waste and enrich soil. Note: This is a composting facility.",
+    "address": "Brooklyn, NY",
+    "phone": "(718) 384-0792",
+    "latitude": 40.65,
+    "longitude": -73.95
+  },
+  {
+    "name": "Monroe County ecopark (Household Hazardous Waste & Recycling)",
+    "description": "Monroe County's drop-off ecopark: HHW, electronics, tires, appliances and specialty recycling for residents.",
+    "address": "10 Avion Drive, Rochester, NY 14624",
+    "phone": "(585) 753-7600",
+    "latitude": 43.1195,
+    "longitude": -77.6729
+  },
+  {
+    "name": "OCRRA — Rock Cut Road (Onondaga County)",
+    "description": "Onondaga County Resource Recovery Agency drop-off site (trash & recycling, resident drop-offs).",
+    "address": "5808 Rock Cut Road, Jamesville, NY 13078",
+    "phone": "(315) 453-2866",
+    "latitude": 43.0389,
+    "longitude": -76.0708
+  },
+  {
+    "name": "Yonkers Recycling Center",
+    "description": "City of Yonkers municipal recycling center accepting household recyclables and other programs.",
+    "address": "735 Saw Mill River Road, Yonkers, NY 10710",
+    "phone": "(914) 377-6752",
+    "latitude": 40.9458,
+    "longitude": -73.8851
+  },
+  {
+    "name": "Westchester County Household Material Recovery Facility (H-MRF)",
+    "description": "Westchester appointment-only HHW drop-off (household hazardous waste, electronics, paint, etc.).",
+    "address": "15 Woods Road, Valhalla, NY 10595",
+    "phone": "(914) 813-5425",
+    "latitude": 41.0606,
+    "longitude": -73.7822
+  },
+  {
+    "name": "City of Buffalo — Electronic Waste Recycling Drop-Off",
+    "description": "City of Buffalo e-waste drop-off location for residents (televisions, computers and other electronics).",
+    "address": "1120 Seneca Street, Buffalo, NY 14210",
+    "phone": "Call 311 or (716) 851-4890",
+    "latitude": 42.8785,
+    "longitude": -78.8684
+  },
+  {
+    "name": "Sunnking Sustainable Solutions — Brockport (drop-off / events)",
+    "description": "Electronics recycling provider; runs drop-off locations and community e-recycling events (residential & small business services).",
+    "address": "4 Owens Road, Brockport, NY 14420",
+    "phone": "(585) 637-8365",
+    "latitude": 43.2143,
+    "longitude": -78.4135
+  },
+  {
+    "name": "EWASTE+ (Victor / Ontario County)",
+    "description": "e-waste recycling and ITAD services (regional drop-off / processing site, listed on NYSDEC registry).",
+    "address": "7318 Victor Mendon Road, Victor, NY 14564",
+    "phone": "(585) 924-3840",
+    "latitude": 43.0240,
+    "longitude": -77.4328
+  },
+  {
+    "name": "eLot Electronics Recycling (Glenmont, Albany County)",
+    "description": "Registered e-waste recycling facility in Albany County (electronics processing / recycling).",
+    "address": "64 Hannay Lane, Glenmont, NY 12077",
+    "phone": "(518) 266-9385",
+    "latitude": 42.5960,
+    "longitude": -73.8590
+  },
+  {
+    "name": "Area Recycling, LLC (Hamburg / Erie County)",
+    "description": "Scrap & electronics recycling facility serving Western New York (listed in local county resources).",
+    "address": "5590 Maelou Drive, Hamburg, NY 14075",
+    "phone": "(716) 796-8743",
+    "latitude": 42.7644,
+    "longitude": -78.8307
+  },
+  {
+    "name": "RecycleIT (Nanuet, Rockland County)",
+    "description": "Local computer / e-waste drop-off and recycling service in Rockland County (free residential drop-off).",
+    "address": "138 Main Street, Nanuet, NY 10954",
+    "phone": "(845) 474-0110",
+    "latitude": 41.0992,
+    "longitude": -74.0176
+  },
+  {
+    "name": "Pupfish Sustainability Solutions (Hauppauge, Suffolk County)",
+    "description": "e-waste and electronics recycling services serving Long Island (IT asset disposition, secure data destruction).",
+    "address": "415 Oser Avenue, Hauppauge, NY 11788",
+    "phone": "(631) 403-1100",
+    "latitude": 40.8358,
+    "longitude": -73.1796
+  },
+  {
+    "name": "Arrow Scrap Corporation (Holbrook, Suffolk County)",
+    "description": "Metal & electronics recycling — one of multiple Arrow Scrap locations on Long Island (listed on NYSDEC registry).",
+    "address": "1120 Lincoln Avenue, Holbrook, NY 11741",
+    "phone": "(631) 491-3061",
+    "latitude": 40.7968,
+    "longitude": -73.0633
+  },
+  {
+    "name": "Recycle Your Devices (Staten Island - Victory Blvd)",
+    "description": "Registered e-waste collection / drop-off site located on Staten Island (part of NYSDEC registered facilities list).",
+    "address": "1885 Victory Boulevard, Staten Island, NY 10314",
+    "phone": "(929) 322-4430",
+    "latitude": 40.5889,
+    "longitude": -74.1166
+  },
+  {
+    "name": "CNY Resource Recovery (Syracuse)",
+    "description": "Regional scrap, metal and recycling services; accepts various recyclables from residents and businesses.",
+    "address": "5879 Firestone Drive, Syracuse, NY 13206",
+    "phone": "(315) 471-0254",
+    "latitude": 43.0487,
+    "longitude": -76.1061
+  },
+  {
+    "name": "Tompkins County Recycling & Solid Waste Center (Ithaca)",
+    "description": "Tompkins County's central recycling & solid waste facility for residents (drop-off for many material streams).",
+    "address": "122 Commercial Avenue, Ithaca, NY 14850",
+    "phone": "(607) 273-6632",
+          "latitude": 42.4450,
+      "longitude": -76.4965
+    },
+  {
+    "name": "Leader TV Video Service",
+    "description": "Electronics & video repair and sales business in Rochester; included on NYS e-waste collection sites listing.",
+    "address": "1280 Scottsville Rd, Rochester, NY 14624",
+    "phone": "(585) 328-8181",
+    "latitude": 43.1106,
+    "longitude": -77.6359
+  },
+  {
+    "name": "Interstate Waste Service – Chester",
+    "description": "Drop-off / collection site for electronics etc., on NYS collection sites list.",
+    "address": "89 Black Meadow Road, Chester, NY 10918",
+    "phone": "(845) 572-3343",
+    "latitude": 41.3654,
+    "longitude": -74.2728
+  },
+  {
+    "name": "Cornwall on Hudson DPW",
+    "description": "Public works yard accepts electronics / e-waste under NYS program.",
+    "address": "260 Shore Road, Cornwall-on-Hudson, NY 12520",
+    "phone": "(845) 534-7600",
+    "latitude": 41.4359,
+    "longitude": -73.9886
+  },
+  {
+    "name": "All Recycling, Inc.",
+    "description": "Registered e-waste collection facility in Orange County, NY.",
+    "address": "279 South Williams Street, Newburgh, NY 12550",
+    "phone": "(845) 562-7530",
+    "latitude": 41.5030,
+    "longitude": -74.0227
+  },
+  {
+    "name": "Best Buy – Middletown",
+    "description": "Retail drop-off point for covered electronics under NYS collection program.",
+    "address": "1100 North Galleria Drive, Middletown, NY 10941",
+    "phone": "(845) 695-7553",
+    "latitude": 41.4480,
+    "longitude": -74.3932
+  },
+  {
+    "name": "Staples – Victor Commons Boulevard",
+    "description": "Staples retail location that serves as an e-waste collection/drop-off site, per NYS DEC listing.",
+    "address": "7560 Commons Boulevard, Victor, NY 14564",
+    "phone": "(585) 425-8130",
+    "latitude": 43.0480,
+    "longitude": -77.4830
+  },
+  {
+    "name": "The Salvation Army – Rochester (West Ridge Road)",
+    "description": "Charity/resale/donation point often listed for device drop off or collection of electronics via the DEC e-waste list.",
+    "address": "3790 West Ridge Road, Rochester, NY 14626",
+    "phone": "1-800-728-7825",
+    "latitude": 43.1766,
+    "longitude": -77.7126
+  },
+  {
+    "name": "Microworx",
+    "description": "Independent electronics repair / processing business listed among NYS e-waste collection sites.",
+    "address": "20 Allens Creek Road, Rochester, NY 14618",
+    "phone": "(585) 271-0050",
+    "latitude": 43.1260,
+    "longitude": -77.6345
+  },
+  {
+    "name": "Verizon Wireless Retail Store – Webster",
+    "description": "Retail store that accepts some electronics / e-waste via NYS program.",
+    "address": "973 Ridge Road, Webster, NY 14580",
+    "phone": "(585) 872-0620",
+    "latitude": 43.2120,
+    "longitude": -77.4375
+  },
+  {
+    "name": "ProTek Recycling – Albany / Watervliet",
+    "description": "E-waste recycling facility & drop-off, data destruction, registered with NYS DEC.",
+    "address": "2550 9th Avenue, Watervliet, NY 12189",
+    "phone": "(518) 400-5195",
+    "latitude": 42.7430,
+    "longitude": -73.7179
+  },
+  {
+    "name": "Town of Southampton – North Sea Recycling Center",
+    "description": "Recycling center with e-waste collection, for Southampton town residents.",
+    "address": "1370 Majors Path, Southampton, NY 11968",
+    "phone": "631-283-5210",
+    "latitude": 40.9008,
+    "longitude": -72.4295
+  },
+  {
+    "name": "Town of Southampton – Hampton Bays Recycling Center",
+    "description": "Recycling center with e-waste collection services for Town of Southampton.",
+    "address": "30 Jackson Avenue, Hampton Bays, NY 11946",
+    "phone": "631-283-5210",
+    "latitude": 40.8645,
+    "longitude": -72.6300
+  },
+  {
+    "name": "Town of New Castle Recycling Center",
+    "description": "Town of New Castle Recycle Facility: free collection of NYS Covered Electronics etc., plus regular recycling; serves local residents.",
+    "address": "210 Joan Corwin Way (formerly Hunts Lane), Chappaqua, NY 10514",
+    "phone": "914-238-8091",
+    "latitude": 41.1821,
+    "longitude": -73.7238
+  },
+  {
+    "name": "Town of Huntington Recycling Center",
+    "description": "Huntington, Long Island — accepts a variety of recyclables including electronics & special items; residents drop-off facility.",
+    "address": "641 New York Avenue, Huntington, NY",
+    "phone": "631-446-3653",
+    "latitude": 40.8648,
+    "longitude": -73.4259
+  },
+  {
+    "name": "Clinton County Landfill and Recycling",
+    "description": "County landfill + recycling drop-off stations throughout Clinton County, NY.",
+    "address": "286 Sand Road, Morrisonville, NY 12962",
+    "phone": "Check county offices / Casella operations",
+    "latitude": 44.6520,
+    "longitude": -73.5974
+  },
+  {
+    "name": "Village of Scottsville Recycling Center",
+    "description": "Village level collection site in Monroe County, NY from DEC collection site listings.",
+    "address": "389 Scottsville-Mumford Road, Scottsville, NY 14546",
+    "phone": "(585) 889-1584",
+    "latitude": 43.0053,
+    "longitude": -77.6013
+  },
+  {
+    "name": "American Computer Services, LLC",
+    "description": "E-waste electronics recycler listed in NYS collection sites, servicing Spencerport / Monroe County.",
+    "address": "5017 West Ridge Road, Suite B2, Spencerport, NY 14559",
+    "phone": "(585) 488-5309",
+    "latitude": 43.2090,
+    "longitude": -77.7096
+  },
+  {
+    "name": "AT&T Phone Store – Webster, NY",
+    "description": "Telecom retailer drop-off point for electronics on the DEC collection site list.",
+    "address": "60 Square Drive, Webster, NY 14580",
+    "phone": "(800) 880-1077",
+    "latitude": 43.2150,
+    "longitude": -77.4490
+  },
+  {
+    "name": "PLAZA Staples – West Ridge Road",
+    "description": "Retail chain Staples hosting drop-off collection for electronics (some locations) via DEC program.",
+    "address": "1370 West Ridge Road, Rochester, NY 14615",
+    "phone": "(585) 865-8340",
+    "latitude": 43.1615,
+    "longitude": -77.6100
+  },
+  {
+    "name": "Goodwill of the Finger Lakes – Webster Commons",
+    "description": "Goodwill donation / resale / electronics drop-off; listed in NYS DEC collection site registry.",
+    "address": "50 Webster Commons Boulevard, Webster, NY 14580",
+    "phone": "(888) 859-1606",
+          "latitude": 43.2125,
+      "longitude": -77.4855
+    },
+  {
+    "name": "Rockland County Household Hazardous Waste Facility",
+    "description": "Rockland County HHW drop-off facility — accepts household hazardous waste and e-waste from county residents.",
+    "address": "35 Firemen's Memorial Drive, Pomona, NY 10970",
+    "phone": "(845) 364-2444",
+    "latitude": 41.1982,
+    "longitude": -74.0438
+  },
+  {
+    "name": "Ulster County Resource Recovery Agency (UCRRA) - Kingston Transfer Station",
+    "description": "Ulster County transfer station and recycling facility accepting electronics, recyclables, organics and curbside materials (Kingston location).",
+    "address": "999 Flatbush Road, Kingston, NY 12401",
+    "phone": "(845) 336-0600",
+    "latitude": 41.9650,
+    "longitude": -74.0169
+  },
+  {
+    "name": "Broome County Landfill — Household Hazardous Waste / E-Waste Drop-Off",
+    "description": "Broome County landfill HHW & e-waste drop-off site (residents; check county schedule for HHW events).",
+    "address": "286 Knapp Road, Binghamton, NY 13901",
+    "phone": "(607) 778-2250",
+    "latitude": 42.1206,
+    "longitude": -75.9182
+  },
+  {
+    "name": "Town of Hempstead — Homeowner Disposal Area (Residential Disposal Area)",
+    "description": "Town of Hempstead residential disposal area accepts recyclables, e-waste (by resident drop-off) and special pickup arrangements for town residents.",
+    "address": "1600 Merrick Road, Merrick, NY 11566",
+    "phone": "(516) 378-4210",
+    "latitude": 40.6543,
+    "longitude": -73.5598
+  },
+  {
+    "name": "Rapp Road Waste Management Facility (City of Albany / Capital Region)",
+    "description": "City/region waste management facility and drop-off location for various recyclables and scheduled HHW/electronics events.",
+    "address": "525 Rapp Road, Albany, NY 12205",
+    "phone": "(518) 869-3651",
+    "latitude": 42.7194,
+    "longitude": -73.8518
+  },
+  {
+    "name": "Schenectady Recycling & Redemption Center",
+    "description": "Local recycling / bottle redemption center serving Schenectady residents — accepts redeemable bottles & common recyclables.",
+    "address": "1032 State Street, Schenectady, NY 12307",
+    "phone": "(518) 382-5319",
+    "latitude": 42.8059,
+    "longitude": -73.9233
+  },
+  {
+    "name": "Schenectady County Composting & Recycling Facility",
+    "description": "County composting and recycling facility accepting yard waste, some recyclables, and offering compost-related services/programs.",
+    "address": "24 Hetcheltown Road, Schenectady, NY 12306",
+    "phone": "(518) 399-6980",
+    "latitude": 42.8242,
+    "longitude": -73.9396
+  },
+  {
+    "name": "Saratoga County Recycling Center (Ballston Spa / County Farm Road)",
+    "description": "Saratoga County recycling center/transfer station serving county residents (part of the county's network of recycling centers).",
+    "address": "6010 County Farm Road, Ballston Spa, NY 12020",
+    "phone": "(518) 885-4113",
+    "latitude": 42.9805,
+    "longitude": -73.8596
+  },
+  {
+    "name": "Town of Bethlehem — Rupert Road Transfer Station / Delmar Recycling & Transfer",
+    "description": "Town transfer station and recycling drop-off serving Bethlehem/Delmar residents; accepts standard recyclables and some special items.",
+    "address": "445 Delaware Ave, Delmar, NY 12054",
+    "phone": "(518) 439-4955",
+    "latitude": 42.6223,
+    "longitude": -73.8331
+  },
+  {
+    "name": "Town of Brookhaven — Solid Waste Management Facility / Brookhaven Landfill (Yaphank)",
+    "description": "Town of Brookhaven residential drop-off and Materials Recovery Facility (MRF) — accepts household recyclables, some special items and organics at designated sites.",
+    "address": "350 Horseblock Road, Yaphank, NY 11980",
+    "phone": "(631) 451-6222",
+    "latitude": 40.8249,
+    "longitude": -72.9511
   }
 ]
