@@ -367,22 +367,6 @@
     "longitude": -74.01
   },
   {
-    "name": "City Harvest",
-    "description": "A food rescue organization that collects surplus food and delivers it free of charge to food pantries, soup kitchens, and other community programs across NYC. Accepts food donations.",
-    "address": "6 East 32nd Street, New York, NY 10016",
-    "phone": "(646) 412-0600",
-    "latitude": 40.75,
-    "longitude": -73.98
-  },
-  {
-    "name": "NY Common Pantry",
-    "description": "Provides food, housing, and social services to individuals and families in need, aiming to reduce hunger and promote dignity and self-sufficiency. Accepts food donations.",
-    "address": "8 East 109th Street, New York, NY 10029",
-    "phone": "(917) 720-9700",
-    "latitude": 40.79,
-    "longitude": -73.95
-  },
-  {
     "name": "Masbia Soup Kitchen Network",
     "description": "Operates kosher soup kitchens in Brooklyn and Queens, serving over 500 free, hot kosher meals nightly to individuals and families in need. Accepts food donations.",
     "address": "Brooklyn, NY",
@@ -437,46 +421,6 @@
     "phone": "(212) 639-9675",
     "latitude": 40.75,
     "longitude": -73.98
-  },
-  {
-    "name": "Metropolitan New York Coordinating Council on Jewish Poverty",
-    "description": "Provides food assistance, housing, and social services to individuals and families in need. Accepts food donations.",
-    "address": "77 Water Street, Manhattan, NY 10005",
-    "phone": "(212) 453-9600",
-    "latitude": 40.7,
-    "longitude": -74.01
-  },
-  {
-    "name": "Little Sisters of the Assumption Family Health Service",
-    "description": "Offers a food pantry, health services, and family support programs to East Harlem residents. Accepts food donations.",
-    "address": "333 East 115th Street, New York, NY 10029",
-    "phone": "(212) 348-1090",
-    "latitude": 40.79,
-    "longitude": -73.94
-  },
-  {
-    "name": "St. John's Bread and Life",
-    "description": "Provides food, medical, and social services to underserved communities in Brooklyn. Accepts food donations.",
-    "address": "795 Lexington Avenue, Brooklyn, NY 11221",
-    "phone": "(718) 574-0058",
-    "latitude": 40.69,
-    "longitude": -73.93
-  },
-  {
-    "name": "St. Francis Food Pantries and Shelters",
-    "description": "Offers food, shelter, and social services to individuals and families in the Bronx. Accepts food donations.",
-    "address": "223 East 156th Street, Bronx, NY 10451",
-    "phone": "(718) 292-2610",
-    "latitude": 40.82,
-    "longitude": -73.91
-  },
-  {
-    "name": "Food Bank For New York City \u2013 Bronx Office",
-    "description": "Provides food assistance and resources to Bronx residents through a network of community partners. Accepts food donations.",
-    "address": "1231 Lafayette Avenue, Bronx, NY 10474",
-    "phone": "(718) 991-4300",
-    "latitude": 40.83,
-    "longitude": -73.88
   },
   {
     "name": "Earth Matter NY \u2013 Governors Island Composting Facility",
