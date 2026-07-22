@@ -8,7 +8,7 @@ A static web app that helps New York City residents recycle correctly.
 - **Bin color guide** — a breakdown of what belongs in each color bin (blue, brown, green, black).
 - **Quick facts** — commonly misunderstood items (things people assume are recyclable but aren't, and vice versa), plus tips for sustainable habits.
 - **Recycling Bin Game** (`game.html`) — an interactive game where players sort items into the correct bin, reinforcing the guide above.
-- **Recycling & Sustainability Center Map** (`map.html`) — a map of recycling and sustainability center locations across NYC, pulled from `locations.json`.
+- **Recycling & Sustainability Center Map** (`map.html`) — a map of recycling and sustainability center locations across New York, pulled from `locations.json`.
 - **Policy overview** — a summary of recent NYC/NY State recycling regulations, including the Zero Waste Act and the Bag-Waste Reduction Act.
 
 ## Tech stack
