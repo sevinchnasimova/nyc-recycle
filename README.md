@@ -14,7 +14,7 @@ A static web app that helps New York City residents recycle correctly.
 ## Tech stack
 
 - HTML/CSS/JavaScript
-- [Tailwind CSS](https://tailwindcss.com/) for styling (configured via `tailwind.config.js`, compiled output in `dist/`)
+- Tailwind CSS for styling (configured via `tailwind.config.js`, compiled output in `dist/`)
 
 ## Project structure
 
